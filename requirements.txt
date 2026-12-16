@@ -1,0 +1,23 @@
+# LangChain and LangGraph
+langchain
+langgraph
+langchain-core
+langchain-community
+
+# Environment variables
+python-dotenv
+
+# Jupyter Notebook
+ipykernel
+
+#Loaders
+pypdf
+bs4
+arxiv==2.3.1
+pymupdf
+wikipedia
+
+#Split#
+
+#Text_spliting
+langchain-text-splitters    
