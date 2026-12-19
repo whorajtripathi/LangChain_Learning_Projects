@@ -21,3 +21,6 @@ wikipedia
 
 #Text_spliting
 langchain-text-splitters    
+
+
+langchain_groq
