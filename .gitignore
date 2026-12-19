@@ -30,3 +30,9 @@ faiss_index/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+.env
+.env.*
+!.env.example
+.venv/
+.ipynb_checkpoints/
