@@ -1,0 +1,7 @@
+{
+    "dependencies":["."],
+    "graphs":{
+        "openai_agent":"./13_OpenAI_Agent.py:agent"
+    },
+    "env":"../env"
+}

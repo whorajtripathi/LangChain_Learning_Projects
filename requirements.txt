@@ -25,3 +25,4 @@ langchain-text-splitters
 
 langchain_groq
 
+langgraph-cli[inmem]

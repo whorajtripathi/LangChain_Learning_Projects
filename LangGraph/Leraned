@@ -11,3 +11,7 @@ result.response_metadata
 arxiv->apiwraper->queryRun
 
 memmory->memmorySaver->config=config
+
+WorkFLows
+1. Prompt Chaining
+2. 
